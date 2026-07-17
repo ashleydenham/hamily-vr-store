@@ -3,38 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hamily Holdings — VR &amp; Business Tech, Adelaide</title>
-<meta name="description" content="VR headsets, comfort bundles and business technology for Adelaide homes and companies. Local delivery and on-site setup across Adelaide metro.">
+<title>Hamily Holdings VR — Adelaide's VR &amp; Business Tech Deals</title>
+<meta name="description" content="Big deals on VR headsets and business tech for Adelaide. Meta Quest 3 Comfort Bundle $749. Local delivery, on-site setup, real support.">
 <style>
   :root {
-    --paper: #f2f4f1;
-    --card: #ffffff;
-    --ink: #16201b;
-    --ink-soft: #58655e;
-    --line: #d9e0da;
-    --pine: #12312a;
-    --pine-2: #1e5b4f;
-    --pine-tint: #e4efea;
-    --amber: #e4a62a;
-    --amber-ink: #3d2c05;
-    --ok: #1e7d4f;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --paper: #0e1513; --card: #17211d; --ink: #e9efec; --ink-soft: #95a49d;
-      --line: #29352f; --pine: #0c211c; --pine-2: #3f8f7e; --pine-tint: #1b2a25;
-      --amber: #e4a62a; --amber-ink: #3d2c05; --ok: #4cae7f;
-    }
-  }
-  :root[data-theme="light"] {
-    --paper: #f2f4f1; --card: #ffffff; --ink: #16201b; --ink-soft: #58655e;
-    --line: #d9e0da; --pine: #12312a; --pine-2: #1e5b4f; --pine-tint: #e4efea;
-    --amber: #e4a62a; --amber-ink: #3d2c05; --ok: #1e7d4f;
-  }
-  :root[data-theme="dark"] {
-    --paper: #0e1513; --card: #17211d; --ink: #e9efec; --ink-soft: #95a49d;
-    --line: #29352f; --pine: #0c211c; --pine-2: #3f8f7e; --pine-tint: #1b2a25;
-    --amber: #e4a62a; --amber-ink: #3d2c05; --ok: #4cae7f;
+    --yellow: #ffdd00;
+    --black: #131313;
+    --white: #ffffff;
+    --paper: #f4f4f2;
+    --red: #e03131;
+    --ink: #161616;
+    --ink-soft: #5c5c58;
+    --line: #e2e2de;
+    --green: #1e5b4f;
   }
 
   * { box-sizing: border-box; }
@@ -42,241 +23,223 @@
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
     margin: 0;
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
     background: var(--paper);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
-    line-height: 1.5;
+    line-height: 1.45;
   }
-  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
   a { color: inherit; }
-  img, svg { max-width: 100%; }
-  .shell { max-width: 1080px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 32px); }
+  .shell { max-width: 1100px; margin: 0 auto; padding: 0 clamp(14px, 4vw, 32px); }
+  .caps { text-transform: uppercase; letter-spacing: 0.02em; }
 
-  /* ---------- header ---------- */
-  header.site {
-    background: var(--pine);
-    color: #eef4f1;
-    position: sticky; top: 0; z-index: 10;
-    border-bottom: 3px solid var(--amber);
+  /* ---------- top bar ---------- */
+  .topbar { background: var(--black); color: #fff; }
+  .topbar .shell { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+  .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo .tile {
+    background: var(--yellow); color: var(--black);
+    font-weight: 900; font-size: 22px; letter-spacing: -0.03em;
+    padding: 8px 10px; line-height: 1; font-style: italic;
   }
-  .nav {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 16px; padding: 14px 0; flex-wrap: wrap;
+  .logo .word { line-height: 1.1; }
+  .logo .word b { font-size: 15px; letter-spacing: 0.04em; display: block; }
+  .logo .word span { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; opacity: 0.7; }
+  .topnav { display: flex; gap: 20px; font-size: 13.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; flex-wrap: wrap; }
+  .topnav a { text-decoration: none; opacity: 0.9; }
+  .topnav a:hover, .topnav a:focus-visible { color: var(--yellow); opacity: 1; }
+
+  /* ---------- ticker ---------- */
+  .ticker {
+    background: var(--yellow); color: var(--black);
+    font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em;
+    padding: 8px 0; overflow: hidden; white-space: nowrap;
   }
-  .brand { line-height: 1.15; }
-  .brand .top { font-weight: 800; font-size: 18px; letter-spacing: 0.02em; }
-  .brand .bottom {
-    font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; opacity: 0.75;
+  .ticker-inner { display: inline-block; padding-left: 100%; animation: tick 28s linear infinite; }
+  @keyframes tick { to { transform: translateX(-100%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-inner { animation: none; padding-left: 0; white-space: normal; }
   }
-  .nav-links { display: flex; gap: 22px; font-size: 14px; flex-wrap: wrap; }
-  .nav-links a { text-decoration: none; opacity: 0.85; }
-  .nav-links a:hover, .nav-links a:focus-visible { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+  .ticker b { color: var(--red); }
 
   /* ---------- hero ---------- */
-  .hero {
-    background:
-      radial-gradient(90% 120% at 85% 10%, rgba(228,166,42,0.14), transparent 55%),
-      var(--pine);
-    color: #eef4f1;
-    padding: clamp(48px, 8vw, 88px) 0 clamp(44px, 7vw, 76px);
+  .hero { background: var(--black); color: #fff; overflow: hidden; }
+  .hero .shell {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; align-items: center;
+    padding-top: clamp(36px, 6vw, 64px); padding-bottom: clamp(36px, 6vw, 64px);
   }
-  .hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; }
-  @media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } }
-  .kicker {
-    display: inline-block;
-    font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--amber);
-    margin-bottom: 16px;
+  @media (max-width: 780px) { .hero .shell { grid-template-columns: 1fr; } }
+  .hero .scream {
+    font-size: clamp(40px, 7.5vw, 76px);
+    font-weight: 900; font-style: italic; text-transform: uppercase;
+    line-height: 0.95; letter-spacing: -0.03em; margin: 0 0 14px;
   }
-  h1 {
-    margin: 0 0 16px;
-    font-size: clamp(32px, 5.5vw, 52px);
-    line-height: 1.06;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-    font-weight: 800;
-  }
-  .hero p.lede { margin: 0 0 28px; font-size: clamp(15px, 2vw, 17px); line-height: 1.65; opacity: 0.85; max-width: 46ch; }
-  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero .scream .yl { color: var(--yellow); display: block; }
+  .hero .sub { font-size: clamp(15px, 2vw, 18px); opacity: 0.85; margin: 0 0 26px; max-width: 44ch; }
   .btn {
-    display: inline-block; text-decoration: none;
-    padding: 13px 24px; border-radius: 8px;
-    font-weight: 700; font-size: 15px;
-    border: 2px solid transparent;
+    display: inline-block; text-decoration: none; font-weight: 900; text-transform: uppercase;
+    font-size: 15px; letter-spacing: 0.04em; padding: 15px 28px; border: 3px solid transparent;
   }
-  .btn:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
-  .btn-amber { background: var(--amber); color: var(--amber-ink); }
-  .btn-amber:hover { filter: brightness(1.06); }
-  .btn-ghost { border-color: rgba(238,244,241,0.4); color: #eef4f1; }
-  .btn-ghost:hover { border-color: rgba(238,244,241,0.8); }
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .btn-yellow { background: var(--yellow); color: var(--black); }
+  .btn-yellow:hover { background: #ffe94d; }
+  .btn-line { border-color: rgba(255,255,255,0.5); color: #fff; margin-left: 10px; }
+  .btn-line:hover { border-color: #fff; }
+  .hero-art { position: relative; }
   .hero-art svg { width: 100%; height: auto; display: block; }
-  .hero-badges { display: flex; gap: 18px; margin-top: 30px; flex-wrap: wrap; font-size: 13px; opacity: 0.8; }
-  .hero-badges span::before { content: "✓ "; color: var(--amber); font-weight: 700; }
-
-  /* ---------- sections ---------- */
-  section.block { padding: clamp(44px, 7vw, 72px) 0; }
-  section.block + section.block { border-top: 1px solid var(--line); }
-  .section-head { margin-bottom: 30px; max-width: 60ch; }
-  .eyebrow {
-    font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--pine-2); margin: 0 0 10px;
+  .price-burst {
+    position: absolute; top: -8px; right: 4px;
+    width: 132px; height: 132px; border-radius: 50%;
+    background: var(--yellow); color: var(--black);
+    display: grid; place-items: center; text-align: center;
+    transform: rotate(9deg);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.45);
   }
-  h2 { margin: 0 0 10px; font-size: clamp(24px, 3.5vw, 32px); letter-spacing: -0.015em; text-wrap: balance; }
-  .section-head p { margin: 0; color: var(--ink-soft); font-size: 15.5px; }
+  .price-burst .inner { line-height: 1.05; font-weight: 900; }
+  .price-burst .lbl { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; }
+  .price-burst .amt { font-size: 38px; font-style: italic; letter-spacing: -0.04em; }
+  .price-burst .cur { font-size: 11px; }
 
-  /* ---------- product grid ---------- */
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+  /* ---------- deals grid ---------- */
+  section.block { padding: clamp(38px, 6vw, 64px) 0; }
+  .head-row { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+  h2 {
+    margin: 0; font-size: clamp(26px, 4vw, 38px); font-weight: 900; font-style: italic;
+    text-transform: uppercase; letter-spacing: -0.02em;
+  }
+  h2 .accent { background: var(--yellow); padding: 0 8px; }
+  .head-row .note { color: var(--ink-soft); font-size: 13.5px; font-weight: 600; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 16px; }
   .product {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    overflow: hidden;
-    display: flex; flex-direction: column;
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    background: var(--white); border: 1px solid var(--line);
+    display: flex; flex-direction: column; position: relative;
   }
-  .product:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(18, 49, 42, 0.12); }
-  @media (prefers-reduced-motion: reduce) { .product, .product:hover { transform: none; transition: none; } }
-  .product-art { background: var(--pine-tint); padding: 20px; display: grid; place-items: center; min-height: 150px; position: relative; }
-  .flag {
-    position: absolute; top: 12px; left: 12px;
-    background: var(--amber); color: var(--amber-ink);
-    font-size: 10px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
-    padding: 4px 10px; border-radius: 999px;
+  .product:hover { outline: 3px solid var(--black); }
+  .sticker {
+    position: absolute; top: 10px; left: 10px; z-index: 2;
+    background: var(--red); color: #fff;
+    font-size: 11px; font-weight: 900; font-style: italic; text-transform: uppercase;
+    padding: 5px 10px; letter-spacing: 0.05em;
+    transform: rotate(-3deg);
   }
-  .product-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-  .product-body .name { font-weight: 750; font-size: 16.5px; }
-  .product-body .desc { color: var(--ink-soft); font-size: 13.5px; line-height: 1.55; flex: 1; }
-  .price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 12px; }
-  .price { font-weight: 800; font-size: 18px; font-variant-numeric: tabular-nums; }
-  .price small { font-weight: 600; font-size: 11px; color: var(--ink-soft); }
-  .enquire {
-    text-decoration: none; font-weight: 700; font-size: 13.5px;
-    color: var(--pine-2);
-    border: 1.5px solid var(--pine-2);
-    padding: 8px 16px; border-radius: 8px;
-    white-space: nowrap;
+  .sticker.blk { background: var(--black); color: var(--yellow); }
+  .product-art { background: #ececea; padding: 18px; display: grid; place-items: center; min-height: 150px; }
+  .product-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 5px; flex: 1; }
+  .product-body .name { font-weight: 900; font-size: 17px; text-transform: uppercase; font-style: italic; letter-spacing: -0.01em; }
+  .product-body .desc { color: var(--ink-soft); font-size: 13px; line-height: 1.5; flex: 1; }
+  .tag-row { display: flex; align-items: stretch; justify-content: space-between; gap: 10px; margin-top: 12px; }
+  .price-tag {
+    background: var(--yellow); color: var(--black);
+    font-weight: 900; font-style: italic; letter-spacing: -0.03em;
+    padding: 8px 12px; font-size: 24px; line-height: 1;
+    display: flex; align-items: center; gap: 4px;
+    clip-path: polygon(0 0, 100% 0, 94% 100%, 0 100%);
   }
-  .enquire:hover { background: var(--pine-2); color: #fff; }
-  .enquire:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+  .price-tag small { font-size: 10px; font-style: normal; font-weight: 700; letter-spacing: 0.04em; }
+  .grab {
+    display: grid; place-items: center; text-decoration: none;
+    background: var(--black); color: #fff;
+    font-weight: 900; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em;
+    padding: 8px 14px;
+  }
+  .grab:hover { background: var(--red); }
+  .grab:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 
-  /* ---------- services ---------- */
-  .services { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
-  .service {
-    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-    padding: 22px;
-  }
-  .service .ico {
-    width: 42px; height: 42px; border-radius: 10px;
-    background: var(--pine-tint); color: var(--pine-2);
-    display: grid; place-items: center; margin-bottom: 14px;
-  }
-  .service h3 { margin: 0 0 6px; font-size: 16.5px; }
-  .service p { margin: 0; color: var(--ink-soft); font-size: 13.5px; line-height: 1.55; }
+  /* ---------- business strip ---------- */
+  .biz { background: var(--black); color: #fff; }
+  .biz .shell { padding-top: clamp(38px, 6vw, 60px); padding-bottom: clamp(38px, 6vw, 60px); }
+  .biz h2 { color: #fff; margin-bottom: 22px; }
+  .biz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+  .biz-card { border: 1px solid #333; padding: 20px; }
+  .biz-card h3 { margin: 0 0 6px; font-size: 15.5px; text-transform: uppercase; font-style: italic; letter-spacing: 0.02em; color: var(--yellow); }
+  .biz-card p { margin: 0; font-size: 13.5px; opacity: 0.75; line-height: 1.55; }
 
-  /* ---------- local strip ---------- */
-  .local {
-    background: var(--pine); color: #eef4f1;
-    border-radius: 14px;
-    padding: clamp(28px, 5vw, 44px);
-    display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; align-items: center;
+  /* ---------- info strip ---------- */
+  .info-strip { background: var(--yellow); }
+  .info-strip .shell {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px; padding-top: 26px; padding-bottom: 26px;
   }
-  @media (max-width: 700px) { .local { grid-template-columns: 1fr; } }
-  .local h2 { color: #fff; }
-  .local p { opacity: 0.85; font-size: 15px; margin: 0 0 8px; }
-  .local .zones { font-size: 13px; opacity: 0.7; }
-  .steps-mini { display: grid; gap: 14px; }
-  .step-mini { display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: start; }
-  .step-mini .n {
-    width: 34px; height: 34px; border-radius: 50%;
-    background: var(--amber); color: var(--amber-ink);
-    display: grid; place-items: center; font-weight: 800; font-size: 15px;
-  }
-  .step-mini .t { font-weight: 700; }
-  .step-mini .d { font-size: 13.5px; opacity: 0.8; }
+  .info-cell { display: flex; gap: 12px; align-items: flex-start; color: var(--black); }
+  .info-cell .big { font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 15px; }
+  .info-cell .small { font-size: 12.5px; font-weight: 600; opacity: 0.8; }
+  .info-cell svg { flex: none; margin-top: 2px; }
 
-  /* ---------- contact / footer ---------- */
-  .contact-card {
-    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-    padding: clamp(26px, 5vw, 40px);
-    display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
-  }
-  .contact-card h2 { margin-bottom: 6px; }
-  .contact-card p { margin: 0; color: var(--ink-soft); }
-  footer.site {
-    border-top: 1px solid var(--line);
-    padding: 28px 0 40px;
-    color: var(--ink-soft); font-size: 12.5px;
-  }
-  .foot-grid { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  /* ---------- contact ---------- */
+  .contact .shell { text-align: center; padding-top: clamp(40px, 6vw, 64px); padding-bottom: clamp(40px, 6vw, 72px); }
+  .contact p { color: var(--ink-soft); max-width: 52ch; margin: 12px auto 26px; }
+
+  footer.site { background: var(--black); color: #999; font-size: 12px; }
+  footer.site .shell { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 30px; }
 </style>
 </head>
 <body>
 
-<header class="site">
-  <div class="shell nav">
-    <div class="brand">
-      <div class="top">Hamily Holdings</div>
-      <div class="bottom">VR &amp; Business Tech · Adelaide</div>
-    </div>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#gear">VR Gear</a>
-      <a href="#business">For Business</a>
-      <a href="#local">Delivery</a>
+<header class="topbar">
+  <div class="shell">
+    <a class="logo" href="#">
+      <span class="tile">HH</span>
+      <span class="word"><b>HAMILY HOLDINGS</b><span>VR &amp; Business Tech · Adelaide</span></span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#deals">VR Deals</a>
+      <a href="#business">Business</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner">
+    <b>HOT:</b> COMFORT BUNDLE — QUEST 3 + ELITE STRAP W/ BATTERY $749 &nbsp;★&nbsp; ADELAIDE METRO DELIVERY &nbsp;★&nbsp; QUEST 3S FROM $499 &nbsp;★&nbsp; BUSINESS FLEETS QUOTED &nbsp;★&nbsp; ON-SITE SETUP &nbsp;★&nbsp; <b>HOT:</b> COMFORT BUNDLE $749 &nbsp;★&nbsp; ADELAIDE OWNED &amp; OPERATED &nbsp;★&nbsp;
+  </div>
+</div>
+
 <section class="hero">
-  <div class="shell hero-grid">
+  <div class="shell">
     <div>
-      <span class="kicker">Adelaide owned &amp; operated</span>
-      <h1>Virtual reality, set up properly.</h1>
-      <p class="lede">Headsets, comfort bundles and business technology for Adelaide homes and companies — delivered locally, configured before it arrives, and backed by someone you can actually call.</p>
-      <div class="cta-row">
-        <a class="btn btn-amber" href="#gear">Browse VR gear</a>
-        <a class="btn btn-ghost" href="mailto:hello@hamily.com.au?subject=VR%20enquiry%20—%20Hamily%20Holdings">Talk to us</a>
-      </div>
-      <div class="hero-badges">
-        <span>Adelaide metro delivery</span>
-        <span>On-site setup</span>
-        <span>Business fleet support</span>
+      <h1 class="scream">Massive<br>VR deals.<span class="yl">Adelaide.</span></h1>
+      <p class="sub">Headsets, bundles and business tech at sharp prices — configured before delivery and backed by real local support.</p>
+      <div>
+        <a class="btn btn-yellow" href="#deals">Shop the deals</a>
+        <a class="btn btn-line" href="#business">For business</a>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 420 300">
+    <div class="hero-art">
+      <div class="price-burst" role="img" aria-label="Comfort Bundle 749 dollars">
+        <div class="inner">
+          <div class="lbl">Comfort Bundle</div>
+          <div class="amt">$749</div>
+          <div class="cur">AUD · QUEST 3 + ELITE STRAP</div>
+        </div>
+      </div>
+      <svg viewBox="0 0 420 290" aria-hidden="true">
         <defs>
           <linearGradient id="hv" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#fdfdfc"/><stop offset="1" stop-color="#cfd4cf"/>
+            <stop offset="0" stop-color="#fdfdfc"/><stop offset="1" stop-color="#c9cdc9"/>
           </linearGradient>
           <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stop-color="#3a4a56"/><stop offset="1" stop-color="#10161b"/>
           </linearGradient>
         </defs>
-        <!-- glow ring -->
-        <circle cx="210" cy="140" r="118" fill="none" stroke="#e4a62a" stroke-width="1.5" opacity="0.35" stroke-dasharray="4 7"/>
-        <circle cx="210" cy="140" r="138" fill="none" stroke="#eef4f1" stroke-width="1" opacity="0.12"/>
-        <ellipse cx="210" cy="252" rx="130" ry="13" fill="#000" opacity="0.25"/>
-        <!-- straps -->
-        <path d="M85 122 C 60 122 52 152 74 162 L 108 176" fill="none" stroke="#aeb4ae" stroke-width="16" stroke-linecap="round"/>
-        <path d="M335 122 C 360 122 368 152 346 162 L 312 176" fill="none" stroke="#aeb4ae" stroke-width="16" stroke-linecap="round"/>
-        <!-- body -->
-        <rect x="95" y="84" width="230" height="102" rx="48" fill="url(#hv)" stroke="#9aa19a" stroke-width="2.5"/>
-        <rect x="137" y="74" width="19" height="36" rx="9.5" fill="#2c343b"/>
-        <rect x="201" y="69" width="19" height="36" rx="9.5" fill="#2c343b"/>
-        <rect x="265" y="74" width="19" height="36" rx="9.5" fill="#2c343b"/>
-        <circle cx="168" cy="135" r="25" fill="url(#hl)"/>
-        <circle cx="252" cy="135" r="25" fill="url(#hl)"/>
-        <circle cx="161" cy="128" r="7" fill="#8fb6c9" opacity="0.75"/>
-        <circle cx="245" cy="128" r="7" fill="#8fb6c9" opacity="0.75"/>
-        <path d="M120 186 Q 210 216 300 186" fill="none" stroke="#9aa19a" stroke-width="3.5"/>
-        <!-- controllers -->
-        <g transform="translate(76 218) rotate(-14)">
+        <ellipse cx="210" cy="250" rx="135" ry="13" fill="#000" opacity="0.5"/>
+        <path d="M85 118 C 60 118 52 148 74 158 L 108 172" fill="none" stroke="#aeb4ae" stroke-width="16" stroke-linecap="round"/>
+        <path d="M335 118 C 360 118 368 148 346 158 L 312 172" fill="none" stroke="#aeb4ae" stroke-width="16" stroke-linecap="round"/>
+        <rect x="95" y="80" width="230" height="102" rx="48" fill="url(#hv)" stroke="#9aa19a" stroke-width="2.5"/>
+        <rect x="137" y="70" width="19" height="36" rx="9.5" fill="#2c343b"/>
+        <rect x="201" y="65" width="19" height="36" rx="9.5" fill="#2c343b"/>
+        <rect x="265" y="70" width="19" height="36" rx="9.5" fill="#2c343b"/>
+        <circle cx="168" cy="131" r="25" fill="url(#hl)"/>
+        <circle cx="252" cy="131" r="25" fill="url(#hl)"/>
+        <circle cx="161" cy="124" r="7" fill="#8fb6c9" opacity="0.75"/>
+        <circle cx="245" cy="124" r="7" fill="#8fb6c9" opacity="0.75"/>
+        <path d="M120 182 Q 210 212 300 182" fill="none" stroke="#9aa19a" stroke-width="3.5"/>
+        <g transform="translate(76 214) rotate(-14)">
           <circle r="20" fill="none" stroke="#8f968f" stroke-width="6"/>
           <rect x="-8" y="-36" width="16" height="40" rx="8" fill="#e8eae6" stroke="#9aa19a" stroke-width="2"/>
         </g>
-        <g transform="translate(344 218) rotate(14)">
+        <g transform="translate(344 214) rotate(14)">
           <circle r="20" fill="none" stroke="#8f968f" stroke-width="6"/>
           <rect x="-8" y="-36" width="16" height="40" rx="8" fill="#e8eae6" stroke="#9aa19a" stroke-width="2"/>
         </g>
@@ -285,34 +248,33 @@
   </div>
 </section>
 
-<section class="block" id="gear">
+<section class="block" id="deals">
   <div class="shell">
-    <div class="section-head">
-      <p class="eyebrow">VR Gear</p>
-      <h2>Headsets &amp; bundles</h2>
-      <p>Every order is unboxed, updated and account-ready before it reaches your door. Prices in AUD; final quote confirmed on enquiry.</p>
+    <div class="head-row">
+      <h2>This week's <span class="accent">VR deals</span></h2>
+      <span class="note">Prices in AUD. Stock confirmed on enquiry — hit GRAB IT and we'll lock it in.</span>
     </div>
     <div class="grid">
 
       <div class="product">
+        <span class="sticker">Hot price</span>
         <div class="product-art">
-          <span class="flag">Flagship bundle</span>
           <svg viewBox="0 0 220 130" aria-hidden="true">
-            <rect x="35" y="30" width="150" height="62" rx="30" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/>
+            <rect x="35" y="30" width="150" height="62" rx="30" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/>
             <rect x="63" y="24" width="12" height="22" rx="6" fill="#2c343b"/>
             <rect x="104" y="21" width="12" height="22" rx="6" fill="#2c343b"/>
             <rect x="145" y="24" width="12" height="22" rx="6" fill="#2c343b"/>
             <circle cx="83" cy="61" r="14" fill="#1c242b"/><circle cx="137" cy="61" r="14" fill="#1c242b"/>
             <path d="M50 92 Q 110 112 170 92" fill="none" stroke="#b7bcb6" stroke-width="2.5"/>
-            <ellipse cx="110" cy="118" rx="40" ry="6" fill="#1e5b4f" opacity="0.15"/>
+            <ellipse cx="110" cy="115" rx="52" ry="7" fill="#131313" opacity="0.12"/>
           </svg>
         </div>
         <div class="product-body">
           <div class="name">Comfort Bundle</div>
-          <div class="desc">Meta Quest 3 + Elite Strap with Battery. Our most popular package — balanced weight, double the playtime, ready out of the box.</div>
-          <div class="price-row">
-            <span class="price">$749 <small>AUD</small></span>
-            <a class="enquire" href="mailto:hello@hamily.com.au?subject=Enquiry%3A%20Comfort%20Bundle%20(%24749)">Enquire</a>
+          <div class="desc">Meta Quest 3 + Elite Strap with Battery. Balanced weight, double the playtime, delivered ready to wear.</div>
+          <div class="tag-row">
+            <span class="price-tag">$749<small>&nbsp;BUNDLE</small></span>
+            <a class="grab" href="mailto:hello@hamily.com.au?subject=GRAB%20IT%3A%20Comfort%20Bundle%20%24749">Grab it</a>
           </div>
         </div>
       </div>
@@ -320,7 +282,7 @@
       <div class="product">
         <div class="product-art">
           <svg viewBox="0 0 220 130" aria-hidden="true">
-            <rect x="35" y="34" width="150" height="62" rx="30" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/>
+            <rect x="35" y="34" width="150" height="62" rx="30" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/>
             <rect x="63" y="28" width="12" height="22" rx="6" fill="#2c343b"/>
             <rect x="104" y="25" width="12" height="22" rx="6" fill="#2c343b"/>
             <rect x="145" y="28" width="12" height="22" rx="6" fill="#2c343b"/>
@@ -329,19 +291,19 @@
         </div>
         <div class="product-body">
           <div class="name">Meta Quest 3</div>
-          <div class="desc">Mixed-reality headset with pancake lenses and full-colour passthrough. Includes Touch Plus controllers and charger.</div>
-          <div class="price-row">
-            <span class="price">from $619 <small>AUD</small></span>
-            <a class="enquire" href="mailto:hello@hamily.com.au?subject=Enquiry%3A%20Meta%20Quest%203">Enquire</a>
+          <div class="desc">Mixed reality with pancake lenses and full-colour passthrough. Touch Plus controllers included.</div>
+          <div class="tag-row">
+            <span class="price-tag">$619<small>&nbsp;FROM</small></span>
+            <a class="grab" href="mailto:hello@hamily.com.au?subject=GRAB%20IT%3A%20Meta%20Quest%203">Grab it</a>
           </div>
         </div>
       </div>
 
       <div class="product">
+        <span class="sticker blk">Starter pick</span>
         <div class="product-art">
-          <span class="flag">Starter pick</span>
           <svg viewBox="0 0 220 130" aria-hidden="true">
-            <rect x="42" y="36" width="136" height="58" rx="26" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/>
+            <rect x="42" y="36" width="136" height="58" rx="26" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/>
             <circle cx="78" cy="55" r="6" fill="#2c343b"/><circle cx="96" cy="49" r="6" fill="#2c343b"/>
             <circle cx="124" cy="49" r="6" fill="#2c343b"/><circle cx="142" cy="55" r="6" fill="#2c343b"/>
             <circle cx="88" cy="70" r="12" fill="#1c242b"/><circle cx="132" cy="70" r="12" fill="#1c242b"/>
@@ -349,10 +311,10 @@
         </div>
         <div class="product-body">
           <div class="name">Meta Quest 3S</div>
-          <div class="desc">The affordable entry into the same Quest library. Great first headset for kids, students and casual play.</div>
-          <div class="price-row">
-            <span class="price">from $499 <small>AUD</small></span>
-            <a class="enquire" href="mailto:hello@hamily.com.au?subject=Enquiry%3A%20Meta%20Quest%203S">Enquire</a>
+          <div class="desc">Cheapest way into the full Quest library. Perfect first headset for kids, students and casual play.</div>
+          <div class="tag-row">
+            <span class="price-tag">$499<small>&nbsp;FROM</small></span>
+            <a class="grab" href="mailto:hello@hamily.com.au?subject=GRAB%20IT%3A%20Meta%20Quest%203S">Grab it</a>
           </div>
         </div>
       </div>
@@ -367,11 +329,11 @@
           </svg>
         </div>
         <div class="product-body">
-          <div class="name">Elite Strap with Battery</div>
-          <div class="desc">Rigid counterweighted strap with fit dial and extended battery. The single best comfort upgrade for Quest 3.</div>
-          <div class="price-row">
-            <span class="price">$130 <small>AUD</small></span>
-            <a class="enquire" href="mailto:hello@hamily.com.au?subject=Enquiry%3A%20Elite%20Strap%20with%20Battery">Enquire</a>
+          <div class="name">Elite Strap w/ Battery</div>
+          <div class="desc">Rigid counterweighted strap with fit dial and extended battery. The best comfort upgrade, full stop.</div>
+          <div class="tag-row">
+            <span class="price-tag">$130</span>
+            <a class="grab" href="mailto:hello@hamily.com.au?subject=GRAB%20IT%3A%20Elite%20Strap%20with%20Battery">Grab it</a>
           </div>
         </div>
       </div>
@@ -379,7 +341,7 @@
       <div class="product">
         <div class="product-art">
           <svg viewBox="0 0 220 130" aria-hidden="true">
-            <rect x="46" y="34" width="128" height="72" rx="10" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/>
+            <rect x="46" y="34" width="128" height="72" rx="10" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/>
             <rect x="46" y="34" width="128" height="16" rx="8" fill="#dfe2dd"/>
             <rect x="96" y="26" width="28" height="10" rx="5" fill="#9aa19a"/>
             <circle cx="80" cy="80" r="13" fill="none" stroke="#1e5b4f" stroke-width="4"/>
@@ -387,30 +349,30 @@
           </svg>
         </div>
         <div class="product-body">
-          <div class="name">Accessories &amp; care kit</div>
-          <div class="desc">Carry cases, link cables, silicone face covers, lens protectors and charging docks. Tell us your setup, we'll match the kit.</div>
-          <div class="price-row">
-            <span class="price">from $39 <small>AUD</small></span>
-            <a class="enquire" href="mailto:hello@hamily.com.au?subject=Enquiry%3A%20VR%20accessories">Enquire</a>
+          <div class="name">Accessories &amp; care</div>
+          <div class="desc">Cases, link cables, face covers, lens protectors, charging docks. Tell us your setup, we'll match the kit.</div>
+          <div class="tag-row">
+            <span class="price-tag">$39<small>&nbsp;FROM</small></span>
+            <a class="grab" href="mailto:hello@hamily.com.au?subject=GRAB%20IT%3A%20VR%20accessories">Grab it</a>
           </div>
         </div>
       </div>
 
       <div class="product">
+        <span class="sticker">Trade deal</span>
         <div class="product-art">
-          <span class="flag">Business</span>
           <svg viewBox="0 0 220 130" aria-hidden="true">
-            <g transform="translate(28 30)"><rect width="70" height="34" rx="16" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/><circle cx="24" cy="17" r="8" fill="#1c242b"/><circle cx="46" cy="17" r="8" fill="#1c242b"/></g>
-            <g transform="translate(122 30)"><rect width="70" height="34" rx="16" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/><circle cx="24" cy="17" r="8" fill="#1c242b"/><circle cx="46" cy="17" r="8" fill="#1c242b"/></g>
-            <g transform="translate(75 72)"><rect width="70" height="34" rx="16" fill="#f4f5f2" stroke="#b7bcb6" stroke-width="2"/><circle cx="24" cy="17" r="8" fill="#1c242b"/><circle cx="46" cy="17" r="8" fill="#1c242b"/></g>
+            <g transform="translate(28 30)"><rect width="70" height="34" rx="16" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/><circle cx="24" cy="17" r="8" fill="#1c242b"/><circle cx="46" cy="17" r="8" fill="#1c242b"/></g>
+            <g transform="translate(122 30)"><rect width="70" height="34" rx="16" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/><circle cx="24" cy="17" r="8" fill="#1c242b"/><circle cx="46" cy="17" r="8" fill="#1c242b"/></g>
+            <g transform="translate(75 72)"><rect width="70" height="34" rx="16" fill="#fbfbfa" stroke="#b7bcb6" stroke-width="2"/><circle cx="24" cy="17" r="8" fill="#1c242b"/><circle cx="46" cy="17" r="8" fill="#1c242b"/></g>
           </svg>
         </div>
         <div class="product-body">
           <div class="name">Business fleet pack</div>
-          <div class="desc">Multiple headsets provisioned identically — device management, kiosk mode, your training or demo content preloaded.</div>
-          <div class="price-row">
-            <span class="price">quoted <small>per fleet</small></span>
-            <a class="enquire" href="mailto:hello@hamily.com.au?subject=Enquiry%3A%20Business%20VR%20fleet">Enquire</a>
+          <div class="desc">Multiple headsets provisioned identically — device management, kiosk mode, your content preloaded.</div>
+          <div class="tag-row">
+            <span class="price-tag" style="font-size:16px;">QUOTED</span>
+            <a class="grab" href="mailto:hello@hamily.com.au?subject=GRAB%20IT%3A%20Business%20VR%20fleet">Grab it</a>
           </div>
         </div>
       </div>
@@ -419,71 +381,45 @@
   </div>
 </section>
 
-<section class="block" id="business">
+<section class="biz" id="business">
   <div class="shell">
-    <div class="section-head">
-      <p class="eyebrow">For Business</p>
-      <h2>Business tech, handled end to end</h2>
-      <p>From a single demo headset in your showroom to a provisioned training fleet — we scope it, supply it, set it up on site, and support it.</p>
-    </div>
-    <div class="services">
-      <div class="service">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="5"/><circle cx="9" cy="12" r="1.6" fill="currentColor"/><circle cx="15" cy="12" r="1.6" fill="currentColor"/></svg></div>
-        <h3>VR demos &amp; training rooms</h3>
-        <p>Turn-key VR spaces for showrooms, safety training and staff induction — hardware, guardian setup and content included.</p>
-      </div>
-      <div class="service">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div>
-        <h3>Fleet provisioning</h3>
-        <p>Identical, managed headsets at scale: accounts, updates, kiosk mode and remote device management sorted before delivery.</p>
-      </div>
-      <div class="service">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
-        <h3>Smart office &amp; home setup</h3>
-        <p>Meeting-room screens, networks, smart controls and AV — specified and installed for small offices and homes across Adelaide.</p>
-      </div>
-      <div class="service">
-        <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg></div>
-        <h3>On-site support</h3>
-        <p>Real local support, Adelaide metro. If something misbehaves, a person turns up — not a ticket queue.</p>
-      </div>
+    <h2>Business tech, <span style="color: var(--yellow);">done for you</span></h2>
+    <div class="biz-grid">
+      <div class="biz-card"><h3>VR demo &amp; training rooms</h3><p>Turn-key VR spaces for showrooms, safety training and staff induction — hardware, setup and content included.</p></div>
+      <div class="biz-card"><h3>Fleet provisioning</h3><p>Identical managed headsets at scale: accounts, updates, kiosk mode and remote management sorted before delivery.</p></div>
+      <div class="biz-card"><h3>Smart office &amp; AV</h3><p>Meeting-room screens, networks and smart controls — specified and installed for offices across Adelaide.</p></div>
+      <div class="biz-card"><h3>Real local support</h3><p>If something misbehaves, a person turns up — not a ticket queue. Adelaide metro, same-day response.</p></div>
     </div>
   </div>
 </section>
 
-<section class="block" id="local">
+<div class="info-strip">
   <div class="shell">
-    <div class="local">
-      <div>
-        <p class="eyebrow" style="color: var(--amber);">Local delivery</p>
-        <h2>Adelaide metro, delivered &amp; set up</h2>
-        <p>We're based in Adelaide's south and deliver across the metro area. Comfort Bundles come charged, updated and signed in — you go from box to headset in minutes.</p>
-        <p class="zones mono">HQ 5048 · CBD &amp; inner metro · south to Seaford · north to Gawler by arrangement</p>
-      </div>
-      <div class="steps-mini">
-        <div class="step-mini"><span class="n">1</span><div><div class="t">Enquire</div><div class="d">Tell us what you're after — gear, bundle or business fit-out.</div></div></div>
-        <div class="step-mini"><span class="n">2</span><div><div class="t">Quote &amp; prep</div><div class="d">Fixed quote, then we configure everything before dispatch.</div></div></div>
-        <div class="step-mini"><span class="n">3</span><div><div class="t">Delivery or install</div><div class="d">Local drop-off, or on-site setup for business orders.</div></div></div>
-      </div>
+    <div class="info-cell">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="1" y="6" width="14" height="11" rx="2"/><path d="M15 10h4l3 3v4h-7z"/><circle cx="6" cy="18.5" r="1.8"/><circle cx="18" cy="18.5" r="1.8"/></svg>
+      <div><div class="big">Adelaide metro delivery</div><div class="small">Based in the south (5048), CBD to Seaford, north by arrangement.</div></div>
+    </div>
+    <div class="info-cell">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 2l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 15.6 6.6 18.5l1.2-6L3.3 8.3l6.1-.7z"/></svg>
+      <div><div class="big">Configured before it ships</div><div class="small">Charged, updated and signed in — box to headset in minutes.</div></div>
+    </div>
+    <div class="info-cell">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      <div><div class="big">Talk to a human</div><div class="small">Enquiries answered same day, Adelaide time.</div></div>
     </div>
   </div>
-</section>
+</div>
 
-<section class="block" id="contact">
+<section class="contact" id="contact">
   <div class="shell">
-    <div class="contact-card">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>Tell us what you're building.</h2>
-        <p>Enquiries answered same day, Adelaide time.</p>
-      </div>
-      <a class="btn btn-amber" href="mailto:hello@hamily.com.au?subject=Enquiry%20—%20Hamily%20Holdings%20VR%20%26%20Business%20Tech">hello@hamily.com.au</a>
-    </div>
+    <h2>Want it? <span class="accent" style="background: var(--yellow); padding: 0 8px;">Say the word.</span></h2>
+    <p>Email us what you're after — a bundle, a single headset, or a business fit-out — and we'll come back same day with a fixed quote and a delivery window.</p>
+    <a class="btn btn-yellow" href="mailto:hello@hamily.com.au?subject=Enquiry%20—%20Hamily%20Holdings%20VR">hello@hamily.com.au</a>
   </div>
 </section>
 
 <footer class="site">
-  <div class="shell foot-grid">
+  <div class="shell">
     <span>© 2026 Hamily Holdings — VR &amp; Business Tech, Adelaide, South Australia.</span>
     <span>Meta Quest is a trademark of Meta Platforms, Inc. Hamily Holdings is an independent local reseller and integrator.</span>
   </div>
